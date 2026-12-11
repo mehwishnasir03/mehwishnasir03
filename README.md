@@ -7,7 +7,6 @@ I work across security and software: testing web apps and systems for weaknesses
 ### 🔐 What I work on
 - **Security:** web penetration testing, vulnerability assessment, reverse engineering, static analysis
 - **Blockchain:** secure Solidity smart contracts on Ethereum / EVM
-- **Software supply chain:** finding known vulnerabilities in project dependencies
 - **Data and ML:** Python analysis and models, tested honestly
 
 ### 🚀 Projects
